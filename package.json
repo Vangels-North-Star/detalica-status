@@ -1,0 +1,13 @@
+{
+  "name": "detalica-status",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Detalica status page, checked and published from outside the production server",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  }
+}

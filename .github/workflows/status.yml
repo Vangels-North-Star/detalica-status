@@ -1,0 +1,80 @@
+name: Status
+
+# Checks Detalica from GitHub's machines, outside the production server, and
+# publishes the page. History lives on the status-data branch so main only
+# changes when a person changes it.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [incidents.json, services.json, src/**, scripts/**]
+
+concurrency:
+  group: status
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  status:
+    # Off until switched on: a private repository pays for every run. Set the
+    # repository variable STATUS_CHECKS_ENABLED to true to start the checks.
+    if: vars.STATUS_CHECKS_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the history
+        run: |
+          if git fetch --depth=1 origin status-data; then
+            git worktree add data FETCH_HEAD
+          else
+            git worktree add --orphan -b status-data data
+          fi
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check every service
+        # An edit to incidents.json republishes the page without counting as a check.
+        if: github.event_name != 'push'
+        run: node scripts/check.mjs --data data
+
+      - name: Build the page
+        run: node scripts/build.mjs --data data --out site
+
+      - name: Save the history
+        if: github.event_name != 'push'
+        working-directory: data
+        run: |
+          git config user.name "detalica-status"
+          git config user.email "status@detalica.com"
+          git add history.json
+          git commit -q -m "chore: record status checks" || exit 0
+          git push -q origin HEAD:status-data
+
+      - uses: actions/upload-pages-artifact@v3
+        if: vars.PAGES_ENABLED == 'true'
+        with:
+          path: site
+
+  # Its own job because only it needs the github-pages environment, and a
+  # private repository on the free plan has no environments.
+  deploy:
+    needs: status
+    if: vars.PAGES_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,47 @@
+{
+  "timeoutMs": 10000,
+  "slowMs": 4000,
+  "services": [
+    {
+      "id": "api",
+      "name": { "mk": "Сервер", "en": "Server", "al": "Serveri" },
+      "check": {
+        "type": "http",
+        "url": "https://api.detalica.com/health?deep",
+        "expectStatus": [200],
+        "expectJson": { "healthy": true }
+      }
+    },
+    {
+      "id": "realtime",
+      "name": { "mk": "Ажурирања во живо", "en": "Live updates", "al": "Përditësime të drejtpërdrejta" },
+      "check": {
+        "type": "websocket",
+        "url": "wss://api.detalica.com/ws",
+        "expectStatus": [101, 401]
+      }
+    },
+    {
+      "id": "venue",
+      "name": { "mk": "Веб апликација за локали", "en": "Venue web app", "al": "Aplikacioni web për lokalet" },
+      "check": { "type": "http", "url": "https://astraioncode.detalica.com/", "expectStatus": [200] }
+    },
+    {
+      "id": "website",
+      "name": { "mk": "Веб страница", "en": "Website", "al": "Faqja e internetit" },
+      "check": { "type": "http", "url": "https://www.detalica.com/", "expectStatus": [200] }
+    },
+    {
+      "id": "admin",
+      "name": { "mk": "Администрација", "en": "Administration", "al": "Administrimi" },
+      "check": { "type": "http", "url": "https://admin.detalica.com/", "expectStatus": [200] }
+    },
+    {
+      "id": "suppliers",
+      "enabled": false,
+      "note": "Detalica for Suppliers is not running in production yet. Set its address and remove enabled: false once it is.",
+      "name": { "mk": "Detalica за добавувачи", "en": "Detalica for Suppliers", "al": "Detalica për furnitorët" },
+      "check": { "type": "http", "url": "https://suppliers.detalica.com/", "expectStatus": [200] }
+    }
+  ]
+}

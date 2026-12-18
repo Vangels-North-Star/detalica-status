@@ -23,11 +23,23 @@
           "ms": 562,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2026-12-18T23:56:24.414Z",
+          "ok": true,
+          "ms": 591,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
         "2026-12-18": {
           "checks": 3,
+          "failed": 0,
+          "slow": 0
+        },
+        "2026-12-19": {
+          "checks": 1,
           "failed": 0,
           "slow": 0
         }
@@ -56,11 +68,23 @@
           "ms": 514,
           "status": 401,
           "error": null
+        },
+        {
+          "at": "2026-12-18T23:56:24.449Z",
+          "ok": true,
+          "ms": 531,
+          "status": 401,
+          "error": null
         }
       ],
       "days": {
         "2026-12-18": {
           "checks": 3,
+          "failed": 0,
+          "slow": 0
+        },
+        "2026-12-19": {
+          "checks": 1,
           "failed": 0,
           "slow": 0
         }
@@ -89,11 +113,23 @@
           "ms": 552,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2026-12-18T23:56:24.453Z",
+          "ok": true,
+          "ms": 594,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
         "2026-12-18": {
           "checks": 3,
+          "failed": 0,
+          "slow": 0
+        },
+        "2026-12-19": {
+          "checks": 1,
           "failed": 0,
           "slow": 0
         }
@@ -122,11 +158,23 @@
           "ms": 693,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2026-12-18T23:56:24.454Z",
+          "ok": true,
+          "ms": 546,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
         "2026-12-18": {
           "checks": 3,
+          "failed": 0,
+          "slow": 0
+        },
+        "2026-12-19": {
+          "checks": 1,
           "failed": 0,
           "slow": 0
         }
@@ -155,11 +203,23 @@
           "ms": 536,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2026-12-18T23:56:24.455Z",
+          "ok": true,
+          "ms": 565,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
         "2026-12-18": {
           "checks": 3,
+          "failed": 0,
+          "slow": 0
+        },
+        "2026-12-19": {
+          "checks": 1,
           "failed": 0,
           "slow": 0
         }

@@ -16,11 +16,18 @@
           "ms": 731,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2026-12-18T20:44:21.813Z",
+          "ok": true,
+          "ms": 562,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
         "2026-12-18": {
-          "checks": 2,
+          "checks": 3,
           "failed": 0,
           "slow": 0
         }
@@ -42,11 +49,18 @@
           "ms": 692,
           "status": 401,
           "error": null
+        },
+        {
+          "at": "2026-12-18T20:44:21.851Z",
+          "ok": true,
+          "ms": 514,
+          "status": 401,
+          "error": null
         }
       ],
       "days": {
         "2026-12-18": {
-          "checks": 2,
+          "checks": 3,
           "failed": 0,
           "slow": 0
         }
@@ -68,11 +82,18 @@
           "ms": 745,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2026-12-18T20:44:21.853Z",
+          "ok": true,
+          "ms": 552,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
         "2026-12-18": {
-          "checks": 2,
+          "checks": 3,
           "failed": 0,
           "slow": 0
         }
@@ -94,11 +115,18 @@
           "ms": 890,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2026-12-18T20:44:21.854Z",
+          "ok": true,
+          "ms": 693,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
         "2026-12-18": {
-          "checks": 2,
+          "checks": 3,
           "failed": 0,
           "slow": 0
         }
@@ -120,11 +148,18 @@
           "ms": 788,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2026-12-18T20:44:21.855Z",
+          "ok": true,
+          "ms": 536,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
         "2026-12-18": {
-          "checks": 2,
+          "checks": 3,
           "failed": 0,
           "slow": 0
         }

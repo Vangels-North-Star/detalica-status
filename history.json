@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "services": {
+    "api": {
+      "recent": [
+        {
+          "at": "2026-12-18T11:27:11.519Z",
+          "ok": true,
+          "ms": 583,
+          "status": 200,
+          "error": null
+        }
+      ],
+      "days": {
+        "2026-12-18": {
+          "checks": 1,
+          "failed": 0,
+          "slow": 0
+        }
+      },
+      "outages": []
+    },
+    "realtime": {
+      "recent": [
+        {
+          "at": "2026-12-18T11:27:11.550Z",
+          "ok": true,
+          "ms": 533,
+          "status": 401,
+          "error": null
+        }
+      ],
+      "days": {
+        "2026-12-18": {
+          "checks": 1,
+          "failed": 0,
+          "slow": 0
+        }
+      },
+      "outages": []
+    },
+    "venue": {
+      "recent": [
+        {
+          "at": "2026-12-18T11:27:11.552Z",
+          "ok": true,
+          "ms": 600,
+          "status": 200,
+          "error": null
+        }
+      ],
+      "days": {
+        "2026-12-18": {
+          "checks": 1,
+          "failed": 0,
+          "slow": 0
+        }
+      },
+      "outages": []
+    },
+    "website": {
+      "recent": [
+        {
+          "at": "2026-12-18T11:27:11.553Z",
+          "ok": true,
+          "ms": 566,
+          "status": 200,
+          "error": null
+        }
+      ],
+      "days": {
+        "2026-12-18": {
+          "checks": 1,
+          "failed": 0,
+          "slow": 0
+        }
+      },
+      "outages": []
+    },
+    "admin": {
+      "recent": [
+        {
+          "at": "2026-12-18T11:27:11.554Z",
+          "ok": true,
+          "ms": 620,
+          "status": 200,
+          "error": null
+        }
+      ],
+      "days": {
+        "2026-12-18": {
+          "checks": 1,
+          "failed": 0,
+          "slow": 0
+        }
+      },
+      "outages": []
+    }
+  }
+}

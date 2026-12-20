@@ -79,6 +79,13 @@
           "ms": 751,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2026-12-20T12:55:15.272Z",
+          "ok": true,
+          "ms": 580,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
@@ -93,7 +100,7 @@
           "slow": 0
         },
         "2026-12-20": {
-          "checks": 2,
+          "checks": 3,
           "failed": 0,
           "slow": 0
         }
@@ -178,6 +185,13 @@
           "ms": 667,
           "status": 401,
           "error": null
+        },
+        {
+          "at": "2026-12-20T12:55:15.302Z",
+          "ok": true,
+          "ms": 532,
+          "status": 401,
+          "error": null
         }
       ],
       "days": {
@@ -192,7 +206,7 @@
           "slow": 0
         },
         "2026-12-20": {
-          "checks": 2,
+          "checks": 3,
           "failed": 0,
           "slow": 0
         }
@@ -277,6 +291,13 @@
           "ms": 761,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2026-12-20T12:55:15.304Z",
+          "ok": true,
+          "ms": 574,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
@@ -291,7 +312,7 @@
           "slow": 0
         },
         "2026-12-20": {
-          "checks": 2,
+          "checks": 3,
           "failed": 0,
           "slow": 0
         }
@@ -376,6 +397,13 @@
           "ms": 870,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2026-12-20T12:55:15.305Z",
+          "ok": true,
+          "ms": 591,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
@@ -390,7 +418,7 @@
           "slow": 0
         },
         "2026-12-20": {
-          "checks": 2,
+          "checks": 3,
           "failed": 0,
           "slow": 0
         }
@@ -475,6 +503,13 @@
           "ms": 776,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2026-12-20T12:55:15.306Z",
+          "ok": true,
+          "ms": 618,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
@@ -489,7 +524,7 @@
           "slow": 0
         },
         "2026-12-20": {
-          "checks": 2,
+          "checks": 3,
           "failed": 0,
           "slow": 0
         }

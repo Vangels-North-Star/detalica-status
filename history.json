@@ -4,13 +4,6 @@
     "api": {
       "recent": [
         {
-          "at": "2026-12-22T02:54:48.628Z",
-          "ok": true,
-          "ms": 670,
-          "status": 200,
-          "error": null
-        },
-        {
           "at": "2026-12-22T09:58:41.703Z",
           "ok": true,
           "ms": 599,
@@ -86,6 +79,13 @@
           "ms": 981,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2026-12-25T01:28:00.942Z",
+          "ok": true,
+          "ms": 813,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
@@ -123,19 +123,17 @@
           "checks": 4,
           "failed": 0,
           "slow": 0
+        },
+        "2026-12-25": {
+          "checks": 1,
+          "failed": 0,
+          "slow": 0
         }
       },
       "outages": []
     },
     "realtime": {
       "recent": [
-        {
-          "at": "2026-12-22T02:54:48.663Z",
-          "ok": true,
-          "ms": 629,
-          "status": 401,
-          "error": null
-        },
         {
           "at": "2026-12-22T09:58:41.773Z",
           "ok": true,
@@ -212,6 +210,13 @@
           "ms": 847,
           "status": 401,
           "error": null
+        },
+        {
+          "at": "2026-12-25T01:28:01.019Z",
+          "ok": true,
+          "ms": 716,
+          "status": 401,
+          "error": null
         }
       ],
       "days": {
@@ -249,19 +254,17 @@
           "checks": 4,
           "failed": 0,
           "slow": 0
+        },
+        "2026-12-25": {
+          "checks": 1,
+          "failed": 0,
+          "slow": 0
         }
       },
       "outages": []
     },
     "venue": {
       "recent": [
-        {
-          "at": "2026-12-22T02:54:48.666Z",
-          "ok": true,
-          "ms": 629,
-          "status": 200,
-          "error": null
-        },
         {
           "at": "2026-12-22T09:58:41.775Z",
           "ok": true,
@@ -338,6 +341,13 @@
           "ms": 871,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2026-12-25T01:28:01.021Z",
+          "ok": true,
+          "ms": 794,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
@@ -375,19 +385,17 @@
           "checks": 4,
           "failed": 0,
           "slow": 0
+        },
+        "2026-12-25": {
+          "checks": 1,
+          "failed": 0,
+          "slow": 0
         }
       },
       "outages": []
     },
     "website": {
       "recent": [
-        {
-          "at": "2026-12-22T02:54:48.667Z",
-          "ok": true,
-          "ms": 677,
-          "status": 200,
-          "error": null
-        },
         {
           "at": "2026-12-22T09:58:41.776Z",
           "ok": true,
@@ -464,6 +472,13 @@
           "ms": 880,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2026-12-25T01:28:01.022Z",
+          "ok": true,
+          "ms": 887,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
@@ -501,19 +516,17 @@
           "checks": 4,
           "failed": 0,
           "slow": 0
+        },
+        "2026-12-25": {
+          "checks": 1,
+          "failed": 0,
+          "slow": 0
         }
       },
       "outages": []
     },
     "admin": {
       "recent": [
-        {
-          "at": "2026-12-22T02:54:48.668Z",
-          "ok": true,
-          "ms": 626,
-          "status": 200,
-          "error": null
-        },
         {
           "at": "2026-12-22T09:58:41.777Z",
           "ok": true,
@@ -590,6 +603,13 @@
           "ms": 877,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2026-12-25T01:28:01.023Z",
+          "ok": true,
+          "ms": 773,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
@@ -625,6 +645,11 @@
         },
         "2026-12-24": {
           "checks": 4,
+          "failed": 0,
+          "slow": 0
+        },
+        "2026-12-25": {
+          "checks": 1,
           "failed": 0,
           "slow": 0
         }

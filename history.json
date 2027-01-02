@@ -4,13 +4,6 @@
     "api": {
       "recent": [
         {
-          "at": "2026-12-29T22:09:41.813Z",
-          "ok": true,
-          "ms": 960,
-          "status": 200,
-          "error": null
-        },
-        {
           "at": "2026-12-30T02:43:40.368Z",
           "ok": true,
           "ms": 736,
@@ -84,6 +77,13 @@
           "at": "2027-01-01T22:09:48.807Z",
           "ok": true,
           "ms": 646,
+          "status": 200,
+          "error": null
+        },
+        {
+          "at": "2027-01-02T02:42:45.885Z",
+          "ok": true,
+          "ms": 595,
           "status": 200,
           "error": null
         }
@@ -163,19 +163,17 @@
           "checks": 4,
           "failed": 0,
           "slow": 0
+        },
+        "2027-01-02": {
+          "checks": 1,
+          "failed": 0,
+          "slow": 0
         }
       },
       "outages": []
     },
     "realtime": {
       "recent": [
-        {
-          "at": "2026-12-29T22:09:41.886Z",
-          "ok": true,
-          "ms": 853,
-          "status": 401,
-          "error": null
-        },
         {
           "at": "2026-12-30T02:43:40.499Z",
           "ok": true,
@@ -252,6 +250,13 @@
           "ms": 615,
           "status": 401,
           "error": null
+        },
+        {
+          "at": "2027-01-02T02:42:45.912Z",
+          "ok": true,
+          "ms": 569,
+          "status": 401,
+          "error": null
         }
       ],
       "days": {
@@ -329,19 +334,17 @@
           "checks": 4,
           "failed": 0,
           "slow": 0
+        },
+        "2027-01-02": {
+          "checks": 1,
+          "failed": 0,
+          "slow": 0
         }
       },
       "outages": []
     },
     "venue": {
       "recent": [
-        {
-          "at": "2026-12-29T22:09:41.888Z",
-          "ok": true,
-          "ms": 895,
-          "status": 200,
-          "error": null
-        },
         {
           "at": "2026-12-30T02:43:40.502Z",
           "ok": true,
@@ -418,6 +421,13 @@
           "ms": 630,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2027-01-02T02:42:45.915Z",
+          "ok": true,
+          "ms": 617,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
@@ -495,19 +505,17 @@
           "checks": 4,
           "failed": 0,
           "slow": 0
+        },
+        "2027-01-02": {
+          "checks": 1,
+          "failed": 0,
+          "slow": 0
         }
       },
       "outages": []
     },
     "website": {
       "recent": [
-        {
-          "at": "2026-12-29T22:09:41.889Z",
-          "ok": true,
-          "ms": 1028,
-          "status": 200,
-          "error": null
-        },
         {
           "at": "2026-12-30T02:43:40.503Z",
           "ok": true,
@@ -584,6 +592,13 @@
           "ms": 758,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2027-01-02T02:42:45.916Z",
+          "ok": true,
+          "ms": 591,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
@@ -661,19 +676,17 @@
           "checks": 4,
           "failed": 0,
           "slow": 0
+        },
+        "2027-01-02": {
+          "checks": 1,
+          "failed": 0,
+          "slow": 0
         }
       },
       "outages": []
     },
     "admin": {
       "recent": [
-        {
-          "at": "2026-12-29T22:09:41.890Z",
-          "ok": true,
-          "ms": 896,
-          "status": 200,
-          "error": null
-        },
         {
           "at": "2026-12-30T02:43:40.504Z",
           "ok": true,
@@ -750,6 +763,13 @@
           "ms": 664,
           "status": 200,
           "error": null
+        },
+        {
+          "at": "2027-01-02T02:42:45.916Z",
+          "ok": true,
+          "ms": 621,
+          "status": 200,
+          "error": null
         }
       ],
       "days": {
@@ -825,6 +845,11 @@
         },
         "2027-01-01": {
           "checks": 4,
+          "failed": 0,
+          "slow": 0
+        },
+        "2027-01-02": {
+          "checks": 1,
           "failed": 0,
           "slow": 0
         }
